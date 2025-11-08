@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Posts</title>
+  <link rel="stylesheet" href="estilos-posts.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+  <script src="posts.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Gestión de Posts</h1>
+    <button id="logoutBtn" class="btn logout">Cerrar sesión</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Lista de Posts</h2>
+      <ul id="postsList"></ul>
+    </section>
+
+    <section>
+      <h2>Crear Nuevo Post</h2>
+      <form id="postForm">
+        <input type="text" id="titulo" placeholder="Título del post" required>
+        <textarea id="contenido" placeholder="Escribí el contenido..." rows="4" required></textarea>
+        <button type="submit">Publicar</button>
+      </form>
+      <div id="mensajePost" style="color:green; text-align:center;"></div>
+    </section>
+  </main>
+</body>
+</html>

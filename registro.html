@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - Blog</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+  <script src="auth.js"></script>
+</head>
+<body class="centrado">
+  <div class="contenedor">
+    <h1>Crear cuenta</h1>
+    <form id="formRegistro" class="formulario">
+      <input type="text" id="nombre" placeholder="Nombre completo" required>
+      <input type="email" id="email" placeholder="Correo electrónico" required>
+      <input type="password" id="password" placeholder="Contraseña" required>
+      <input type="password" id="passwordConfirm" placeholder="Confirmar contraseña" required>
+      <button type="submit" class="btn">Registrarse</button>
+    </form>
+    <p>¿Ya tenés cuenta? <a href="login.html">Iniciar sesión</a></p>
+    <div id="mensajeRegistro" style="color:red; text-align:center;"></div>
+  </div>
+</body>
+</html>

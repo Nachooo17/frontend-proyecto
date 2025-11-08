@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #007bff;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #0056b3;
+    color: #fff;
+    padding: 20px 30px;
+    text-align: center;
+    font-size: 1.6em;
+    letter-spacing: 1px;
+    position: relative;
+    border-radius: 0 0 12px 12px;
+}
+
+#logoutBtn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    padding: 6px 12px;
+    font-size: 0.9em;
+    background-color: #e74c3c;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+#logoutBtn:hover {
+    background-color: #c0392b;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    padding: 40px;
+}
+
+#postsList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.post {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 20px 25px;
+    border-left: 6px solid #007bff;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.post:hover {
+    transform: translateY(-3px);
+    background-color: #e9ecef;
+}
+
+.post h3 {
+    margin: 0 0 10px 0;
+    color: #343a40;
+    font-size: 1.2em;
+}
+
+.post p {
+    color: #495057;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    main {
+        padding: 30px 25px;
+    }
+
+    .post {
+        padding: 15px 20px;
+    }
+
+    button, .btn {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+#postForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#postForm input,
+#postForm textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+#postForm input:focus,
+#postForm textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0,123,255,0.4);
+}
+
+#postForm button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+#postForm button:hover {
+    background-color: #0056b3;
+}
+
+#postFormContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+#postFormContainer .contenedor {
+    background-color: #fff;
+    padding: 40px 50px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
